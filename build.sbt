@@ -12,6 +12,6 @@ libraryDependencies += "io.github.nafg.slick-migration-api" %% "slick-migration-
 
 libraryDependencies += "org.flywaydb" % "flyway-core" % "13.15.0"
 
-libraryDependencies += "com.h2database" % "h2" % "2.5.252" % "test"
+libraryDependencies += "com.h2database" % "h2" % "2.6.260" % "test"
 
 libraryDependencies += "org.scalatest" %% "scalatest" % "3.2.20" % "test"
